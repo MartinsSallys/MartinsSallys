@@ -1,184 +1,61 @@
-<div align="center">
+# Sallys Martins
 
-# 👋 Olá, eu sou Sallys Martins
+[![Back-end, dados e sistemas. Capa azul inspirada no cubo do portfólio.](assets/portfolio-cover.svg)](https://martinssallys.github.io/Portfolio/)
 
-### Desenvolvedor Backend Python | FastAPI | SQLAlchemy | PostgreSQL
+Desenvolvo **APIs, motores de processamento e pipelines de dados** com Python e SQL. Curso Análise e Desenvolvimento de Sistemas na UniCesumar e busco oportunidades júnior em backend, engenharia de software e automação, com preferência por trabalho remoto.
 
-Transformando ideias em aplicações escaláveis, aprendendo todos os dias e construindo projetos completos.
+[Portfólio interativo ↗](https://martinssallys.github.io/Portfolio/) · [Currículo ↗](https://martinssallys.github.io/Portfolio/curriculo/) · [LinkedIn ↗](https://www.linkedin.com/in/sallysmartinsdev/)
 
-<p>
-  <a href="https://github.com/MartinsSallys">
-    <img src="https://img.shields.io/github/followers/MartinsSallys?label=Seguidores&style=for-the-badge">
-  </a>
+## Índice do cubo
 
-  <img src="https://img.shields.io/badge/Linux-Fedora-blue?style=for-the-badge&logo=fedora">
+[**01** JAS Easy Path](#jas) · [**02** FUNDEC-RS](#fundec) · [**03** Postais da Parnaíba](#postais) · [**04** BeckGlobal](#beckglobal)
 
-  <img src="https://img.shields.io/badge/Python-3.13-yellow?style=for-the-badge&logo=python">
+<a name="jas"></a>
 
-</p>
+### 01 / JAS Easy Path
 
-</div>
+`LOGÍSTICA · HACK BRASIL`
 
----
+O lojista cadastra as entregas, e o motor de roteirização calcula a ordem das paradas. Desenvolvi o motor em Python e trabalhei com a equipe para integrá-lo à API.
 
-# 🚀 Sobre mim
+**Tecnologias:** Python · OR-Tools · FastAPI  
+[Código ↗](https://github.com/MartinsSallys/JAS-Easy-Path) · [Ver no portfólio ↗](https://martinssallys.github.io/Portfolio/#jas-easy-path)
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas**
+<a name="fundec"></a>
 
-💻 Apaixonado por desenvolvimento Backend com Python.
+### 02 / FUNDEC-RS
 
-Atualmente foco meus estudos em:
+`DADOS PÚBLICOS · 2º LUGAR NACIONAL NO HACKATHON`
 
-- APIs REST
-- Arquitetura de Software
-- Banco de Dados
-- Docker
-- Testes Automatizados
-- Boas práticas de desenvolvimento
-- Integração com Inteligência Artificial
+Trabalhei na extração, transformação e carga dos dados e no modelo analítico. O painel da equipe mostra como **658 repasses** chegaram a **334 municípios** gaúchos após as enchentes de 2024.
 
-Meu objetivo é construir aplicações que sejam organizadas, escaláveis e prontas para produção.
+**Tecnologias:** Python · pandas · SQLite · Qlik  
+[Repositório da equipe ↗](https://github.com/Nalan27/Hackaton-Excelsior-) · [Ver no portfólio ↗](https://martinssallys.github.io/Portfolio/#fundec-rs)
 
-Acredito que um bom desenvolvedor não apenas faz funcionar, mas entende como o sistema funciona por trás.
+<a name="postais"></a>
 
----
+### 03 / Postais da Parnaíba
 
-# 🛠 Stack Principal
+`FULL STACK · PROJETO PARA CLIENTE`
 
-### Backend
+Desenvolvi um acervo digital de fotografias e crônicas de Parnaíba. Com o painel administrativo, o historiador pode publicar e atualizar o acervo sem editar o código do site.
 
-![Python](https://skillicons.dev/icons?i=python,fastapi)
+**Tecnologias:** FastAPI · PostgreSQL · SQLAlchemy · Alembic · JWT  
+[Código ↗](https://github.com/MartinsSallys/Postais-da-Parnaiba) · [Ver no portfólio ↗](https://martinssallys.github.io/Portfolio/#postais-parnaiba)
 
-### Banco de Dados
+<a name="beckglobal"></a>
 
-![Postgres](https://skillicons.dev/icons?i=postgres)
+### 04 / BeckGlobal
 
-- SQLAlchemy
-- Alembic
+`BACKEND · BASE REUTILIZÁVEL`
 
-### DevOps
+Montei uma base para iniciar APIs em FastAPI sem reescrever autenticação, migrações e configuração do banco a cada projeto.
 
-![Docker](https://skillicons.dev/icons?i=docker,git,github)
+**Tecnologias:** FastAPI · Pydantic · SQLAlchemy · PostgreSQL · Docker · pytest  
+[Código ↗](https://github.com/MartinsSallys/BeckGlobal) · [Ver no portfólio ↗](https://martinssallys.github.io/Portfolio/#beckglobal)
 
-### Ferramentas
+## Sobre e contato
 
-![Linux](https://skillicons.dev/icons?i=linux,bash,vscode)
+Estudo ADS na **UniCesumar** (2026–2028, previsão). No dia a dia dos projetos, uso **Git, Linux, Docker e pytest** para versionar, subir e testar aplicações.
 
-- Poetry
-- Pytest
-- Pydantic
-- GitHub Actions (em aprendizado)
-
----
-
-# 📚 Atualmente estudando
-
-- Arquitetura Limpa
-- JWT Authentication
-- APIs escaláveis
-- Background Tasks
-- Celery
-- Redis
-- Deploy de aplicações
-- Integração com IA
-- React (para projetos Full Stack)
-
----
-
-# 💼 Projetos em destaque
-
-## 🔹 Backend Boilerplate
-
-API construída com foco em projetos reais.
-
-### Tecnologias
-
-- FastAPI
-- SQLAlchemy
-- PostgreSQL
-- Docker
-- Poetry
-- Pytest
-- Alembic
-- JWT
-- Pydantic
-
-### O projeto possui
-
-✅ Arquitetura organizada
-
-✅ CRUD completo
-
-✅ Autenticação JWT
-
-✅ Migrations
-
-✅ Testes automatizados
-
-✅ Documentação Swagger
-
----
-
-## 🔹 Projetos Full Stack
-
-Além do Backend também desenvolvo interfaces modernas utilizando React para integração completa entre Frontend e API.
-
----
-
-# 📈 Atualmente evoluindo em
-
-✔ Clean Code
-
-✔ SOLID
-
-✔ Design Patterns
-
-✔ Arquitetura
-
-✔ Docker
-
-✔ Testes
-
-✔ Performance
-
-✔ Integração com IA
-
----
-
-# 🎯 Objetivo Profissional
-
-Busco minha primeira oportunidade como Desenvolvedor Backend Python, onde eu possa aprender com profissionais experientes e contribuir com projetos reais.
-
-Tenho facilidade em aprender novas tecnologias, gosto de entender como as coisas funcionam e estou sempre desenvolvendo projetos para evoluir minhas habilidades.
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=MartinsSallys&show_icons=true&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=MartinsSallys&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MartinsSallys&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-# 🌎 Onde me encontrar
-
-- 💼 LinkedIn
-- 📂 GitHub
-- 📧 Email
-
----
-
-<div align="center">
-
-### "Aprender continuamente é o melhor investimento para quem quer construir tecnologia."
-
-⭐ Obrigado por visitar meu perfil.
-
-</div>
+Quer conversar sobre uma vaga ou um projeto de backend, dados ou automação? [Me chama no LinkedIn ↗](https://www.linkedin.com/in/sallysmartinsdev/).

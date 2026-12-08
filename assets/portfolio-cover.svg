@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="318" viewBox="0 0 900 318">
+  <title>Back-end, dados e sistemas</title>
+  <desc>Capa editorial azul e off-white com um cubo isométrico inspirado no portfólio de Sallys Martins.</desc>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0v16" fill="none" stroke="#dce4ff" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="898" height="316" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="318" fill="#fbfbf9"/>
+    <rect x="537" width="363" height="318" fill="#f2f5ff"/>
+    <rect x="537" width="363" height="318" fill="url(#grid)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="316" rx="15" fill="none" stroke="#c6d3ff" stroke-width="2"/>
+  <path d="M537 1v316" stroke="#c6d3ff" stroke-width="2"/>
+  <g font-family="ui-monospace, monospace" font-size="16" letter-spacing="2.4" fill="#2845cc">
+    <text x="44" y="47">SALLYS MARTINS / PORTFÓLIO</text>
+    <text x="44" y="277">PYTHON · SQL · APIs REST</text>
+    <text x="719" y="289" text-anchor="middle" font-size="15">ÍNDICE DO CUBO</text>
+  </g>
+  <path d="M44 248h449" stroke="#c6d3ff"/>
+  <g font-family="Georgia, serif" font-size="78" letter-spacing="-2.5" fill="#0d0d0d">
+    <text x="39" y="140">Back-end,</text>
+    <text x="39" y="218" font-size="60"><tspan fill="#2b50ff" font-style="italic">dados</tspan><tspan dx="12">&amp; sistemas.</tspan></text>
+  </g>
+  <ellipse cx="717" cy="253" rx="111" ry="12" fill="#c9d5ff" opacity=".50"/>
+  <g stroke="#2446cd" stroke-width="1.35" stroke-linejoin="round">
+    <polygon fill="#e4eaff" points="611,101 647,82 683,101 647,120"/>
+    <polygon fill="#c9d5ff" points="647,82 683,63 719,82 683,101"/>
+    <polygon fill="#f3f6ff" points="683,63 719,44 755,63 719,82"/>
+    <polygon fill="#a5b9ff" points="647,120 683,101 719,120 683,139"/>
+    <polygon fill="#2b50ff" points="683,101 719,82 755,101 719,120"/>
+    <polygon fill="#dae3ff" points="719,82 755,63 791,82 755,101"/>
+    <polygon fill="#7897ff" points="683,139 719,120 755,139 719,158"/>
+    <polygon fill="#eef2ff" points="719,120 755,101 791,120 755,139"/>
+    <polygon fill="#c2d1ff" points="755,101 791,82 827,101 791,120"/>
+    <polygon fill="#bacbff" points="611,101 647,120 647,154 611,135"/>
+    <polygon fill="#dbe4ff" points="647,120 683,139 683,173 647,154"/>
+    <polygon fill="#a1b7ff" points="683,139 719,158 719,192 683,173"/>
+    <polygon fill="#e4ebff" points="611,135 647,154 647,188 611,169"/>
+    <polygon fill="#2b50ff" points="647,154 683,173 683,207 647,188"/>
+    <polygon fill="#82a0ff" points="683,173 719,192 719,226 683,207"/>
+    <polygon fill="#98afff" points="611,169 647,188 647,222 611,203"/>
+    <polygon fill="#afc3ff" points="647,188 683,207 683,241 647,222"/>
+    <polygon fill="#cbd9ff" points="683,207 719,226 719,260 683,241"/>
+    <polygon fill="#7091ff" points="719,158 755,139 755,173 719,192"/>
+    <polygon fill="#436aff" points="755,139 791,120 791,154 755,173"/>
+    <polygon fill="#4567ed" points="791,120 827,101 827,135 791,154"/>
+    <polygon fill="#809aff" points="719,192 755,173 755,207 719,226"/>
+    <polygon fill="#5d80ff" points="755,173 791,154 791,188 755,207"/>
+    <polygon fill="#3154ee" points="791,154 827,135 827,169 791,188"/>
+    <polygon fill="#2b50ff" points="719,226 755,207 755,241 719,260"/>
+    <polygon fill="#6e8cff" points="755,207 791,188 791,222 755,241"/>
+    <polygon fill="#4e70fa" points="791,188 827,169 827,203 791,222"/>
+  </g>
+</svg>
